@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Curriculum</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- icon to the browser -->
+  <link rel="icon" href="assets/icon.png">
+  <!-- links to import the font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- navigation bar with navlinks that direct you to the correct part of the page-->
+  <header>
+    <nav class="navbar">
+      <div id="logo">My Personal Curriculum
+      </div>
+
+      <div id="navlinks">
+        <a href="#hero" class="navlink">About</a>
+        <a href="#subjects" class="navlink">Subjects</a>
+        <a href="#logs" class="navlink">Study Log</a>
+        <a href="#progress" class="navlink">Progress</a>
+      </div>
+    </nav>
+  </header>
+
+  <!--hero section and about me-->
+  <div id="hero">
+    <img id="heroimg"
+      src="https://images.unsplash.com/photo-1564067424144-32672eb37819?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      alt="an image" />
+
+    <div id="herotxt">
+      <h1>Hello I'm Lalan</h1>
+      <p>I'm a third year Software Engineering student, I enjoy coding and developing my techical skills but outside of
+        my studies I enjoy reading and I am aiming to read more this year, my physical health
+        is also important to me, I want to be able to move my body however I like so another skill I'm trying to develop
+        is flexibility and mindefulness.
+      </p>
+    </div>
+  </div>
+
+  <!-- using grid to make cards for the subjects-->
+  <section id="subjects">
+    <h1>Subjects I'm Working on</h1>
+  </section>
+  <div id="grid">
+    <!-- added anchor tags that link the subject to the first day where they are mentioned to be studied-->
+    <a href="#day1" class="cardlink">
+      <div class="gcard" id="card1">
+        <h2>Web Development</h2>
+        <dl class="webdev">
+          <!-- using descrition list to add in the data -->
+          <dt>What I'm learning</dt>
+          <dd>HTML, CSS, JS, responsive and intereactive designs.</dd>
+          <dt>Why I'm studying it</dt>
+          <dd>To build sites that are visually intreasting in a way that allows me to show my creative and it's
+            important that the sites I build are user intuative and responsive.</dd>
+          <dt>How I practice</dt>
+          <dd>Coding small personal sites outside of uni projects but also practicing concepts studied in class.</dd>
+        </dl>
+      </div>
+    </a>
+
+    <a href="#day1" class="cardlink">
+      <div class="gcard" id="card2">
+        <h2>Software Testing</h2>
+        <dl class="testing">
+          <dt>What I'm learning</dt>
+          <dd>Software testing techniques such as unit testing, black box testing and white box testing.</dd>
+          <dt>Why I'm studying it</dt>
+          <dd>To ensure the software I build function properly and I can easily identify bugs to correct them.</dd>
+          <dt>How I practice</dt>
+          <dd>We have a project due the 16th so I created a sprint sheet for my group that has weekly tasks we need to
+            complete, we also have a quiz on the 11th so in preparation I study a chapter any day I have the time.</dd>
+        </dl>
+      </div>
+    </a>
+
+    <a href="#day2" class="cardlink">
+      <div class="gcard" id="card3">
+        <h2>Operating Systems</h2>
+        <dl class="os">
+          <dt>What I'm learning</dt>
+          <dd>Learning about how different operating systems operate and manage programs.</dd>
+          <dt>Why I'm studying it</dt>
+          <dd>Knowing how different Operating systems function allows me to utalize the creation of virtual machines
+            which allow me to test and run different softwares safely.</dd>
+          <dt>How I practice</dt>
+          <dd>We have a quiz on the 5th and a lab on 6th so I prepare by reviewing the chapters and practicing the labs.
+          </dd>
+        </dl>
+      </div>
+    </a>
+
+    <a href="#day2" class="cardlink">
+      <div class="gcard" id="card4">
+        <h2>Erasmus+</h2>
+        <dl class="eu">
+          <dt>What I'm learning</dt>
+          <dd>Erasmus is a short mobile exchange program that allows me to collaborate online with students and teachers
+            from other countries to help me grow my technical skills practically.</dd>
+          <dt>Why I'm studying it</dt>
+          <dd>It allows me to work with many different people to gain new ideas and methods, It helps me gain real world
+            working skills and allows me to be immersed and understanding of other cultures.</dd>
+          <dt>How I practice</dt>
+          <dd>I'm in charge of the frontend so I work on improving our site's UI and making sure its connected properly
+            to the backend by using API's, I present my progress during our weekly team meetings which during I get
+            feedback and new tasks from my team members and our supervisor.</dd>
+        </dl>
+      </div>
+    </a>
+
+    <a href="#day1" class="cardlink">
+      <div class="gcard" id="card5">
+        <h2>Literature</h2>
+        <dl class="book">
+          <dt>What I'm learning</dt>
+          <dd>I'm learning how to analyze books and read critically, by reading classic works and informative books then
+            reflecting on them I gain better understanding of the world and myself.</dd>
+          <dt>Why I'm studying it</dt>
+          <dd>Classic literature expands world view and offers different perspectives, it helps provide me with a
+            foundation for understanding philosphy, art, the world and myself.</dd>
+          <dt>How I practice</dt>
+          <dd>I aim to finish a book every 2 weeks, I've finished 13 books already this year and I'm currently reading
+            'Moments of Being' by Virginia Woolf and 'Man and His Symbols' by Carl G. Jung.</dd>
+        </dl>
+      </div>
+    </a>
+
+    <a href="#day2" class="cardlink">
+      <div class="gcard" id="card6">
+        <h2>Health and Wellness</h2>
+        <dl class="health">
+          <dt>What I'm learning</dt>
+          <dd>I'm focused on improving my flexibility and practicing meditation as a part of living a more active, aware
+            and grounded life. I'm learning how to regulate my body and how to keep it mobile.</dd>
+          <dt>Why I'm studying it</dt>
+          <dd>Working on flexibility training allows me to move my body comfortably especially after long hours of
+            studying, it allows me to reach a deeper level of meditation by releasing tension and gives me an increased
+            awareness of my body, together they allow me to reduce stress and regulate my nervous system.</dd>
+          <dt>How I practice</dt>
+          <dd>I meditate every night and try to be active everyday by incorporating short stretching routines during
+            breaks between studying.</dd>
+        </dl>
+      </div>
+    </a>
+  </div>
+
+  <!-- using flex to make cards of daily logs-->
+  <section id="logs">
+    <h1>Daily Logs</h1>
+  </section>
+
+  <div id="flex">
+
+    <div class="fcard" id="day1">
+      <h2>May 2nd</h2>
+
+      <!-- using multiple classes to help with exact css styling -->
+      <div class="log">
+        <div class="data">
+          <dt>1- Software Testing</dt>
+          <dd>At 4:00 I started work on our project due the 16th I worked on our report and made the test cases so that
+            my team can get started on the actual testing process as soon as possible.</dd>
+        </div>
+        <img src="assets/day1t.jpg" alt="Software Testing">
+      </div>
+
+      <div class="log">
+        <div class="data">
+          <dt>2- Web Development</dt>
+          <dd>At 6:00 I created the basic template of this site so that it will be easy to fill out through out the days
+            as I log my process daily.</dd>
+        </div>
+        <img src="assets/day1w.jpg" alt="Web Development">
+      </div>
+
+      <div class="log">
+        <div class="data">
+          <dt>3- Reading</dt>
+          <dd>At 9:30pm I read and reflected on 'Moments of Being', I read the section of "Reminiscences" that uncovers
+            people through the little parts of their day, she helps clear the disnction between the daily routine
+            (cotton weool analogy being moments of non being) and the awareness of true reality; through her analysis of
+            her mother she teaches how to look past the surface and understand the complexity in the simple things.</dd>
+        </div>
+        <img src="assets/day1b.jpeg" alt="Reading">
+      </div>
+    </div>
+
+
+    <div class="fcard" id="day2">
+      <h2>May 3rd</h2>
+
+      <div class="log">
+        <div class="data">
+          <dt>1- Erasmus+</dt>
+          <dd>At 10:00am, Leon and I met with Dr.Omed so we can update him on the current status of our projects and
+            discuss how the program would be advancing going forward.</dd>
+        </div>
+      </div>
+
+      <div class="log">
+        <div class="data">
+          <dt>2- Health</dt>
+          <dd>At 1:30pm I practiced self awaerness through scaning my body and using movements to release tension, I
+            took the time to be present to process the feelings I'm holding in my body and releasing them gently. </dd>
+        </div>
+        <img src="assets/day2s.png" alt="Health">
+      </div>
+
+      <div class="log">
+        <div class="data">
+          <dt>3- Operating Systems</dt>
+          <dd> At 4:15 I started studying operating systems in preperation for the quiz and lab on the 5th and 6th, I
+            first reviewed all the chapters then practiced all the included labs.</dd>
+        </div>
+        <img src="assets/day2o.jpg" alt="Operating Systems">
+      </div>
+
+      <div class="log">
+        <div class="data">
+          <dt>3- Web Development</dt>
+          <dd>At 6:30 I started inputing the data into this site, I added all the infomration in the "subjects" section
+            and I styled the cards in more detail.</dd>
+        </div>
+        <img src="assets/day2w.jpg" alt="Web Development">
+      </div>
+    </div>
+
+
+    <div class="fcard" id="day3">
+      <h2>May 4th</h2>
+
+      <div class="log">
+        <div class="data">
+          <dt>1- Operating Systems</dt>
+          <dd>At 4:00 pm I reviewed all my notes for the quiz we have on the 5th, I went through all the chapters
+            briefly since I had studied it already.</dd>
+        </div>
+        <img src="assets/day3o.jpg" alt="Operating Systems">
+      </div>
+
+      <div class="log">
+        <div class="data">
+          <dt>2- Software Testing</dt>
+          <dd>At 6:30pm I started studying software testing, there are 16 lectures included in our quiz so in
+            preperation I studied lecture 12 and 13.</dd>
+        </div>
+        <img src="assets/day3t.jpg" alt="Software Testing">
+      </div>
+
+
+      <div class="log">
+        <div class="data">
+          <dt>3- Erasmus+</dt>
+          <dd>At 8:00pm we had a group meeting and this week our focus was getting more data from users and stakeholders
+            so that we can implement their needs to our website; I recieved more prototype design ideas to implement
+            into the UI from the design subteam.</dd>
+        </div>
+        <img src="assets/day3e.png" alt="Erasmus">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- adding the progress/summary section, not much styling needed so simpler html -->
+  <section id="progress">
+    <h1>My Summary</h1>
+
+    <div id="summary">
+      <div>
+        <h2>What Improved the Most</h2>
+        <p>My Web Development skills have improved a lot, I feel more comfortable building full sites from scratch
+          without the help of other sources and building this site helped me create a site using everything I've learnt
+          with full creative freedom. Additionally, my understanding of Software Testing has improved, studying a little
+          each day has helped me break down the large amount of chapters into manageable tasks.
+          <br> Outside of academics I've learnt how to improve my mental clarity, I've learnt how to be more observant
+          and be introspective of the life around me.
+        </p>
+      </div>
+
+      <div>
+        <h2>Challenges I Faced</h2>
+        <p>My biggest challenge was managing multiple deadlines and quizzes while still trying to find time for my
+          passions so I don't get burnt out from over-studying but I think I managed well to get everything done by
+          making sure I have a well organized planner and sticking to it.</p>
+      </div>
+
+      <div>
+        <h2>What I Plan to Improve</h2>
+        <p>I plan to improve my web development skills to ensure I deliver a well polished and interactive design to our
+          Erasmus client, I also plan to make it a point to take moments of small pauses to slow down and become more
+          aware.</p>
+      </div>
+  </section>
+
+
+</body>
+
+</html>

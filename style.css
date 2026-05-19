@@ -1,0 +1,258 @@
+* {
+    scroll-behavior: smooth;
+}
+
+/* font and background color for the whole site*/
+body {
+    margin: 0;
+    font-family: "Emilys Candy", serif;
+    font-weight: 400;
+    font-style: normal;
+    background: linear-gradient(#F0D7DA, #c3b69d, #F0D7DA);
+}
+
+
+/* nav bar styling */
+header {
+    background-color: rgb(235, 186, 201);
+    padding: 1em;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+#logo {
+    font-weight: bolder;
+    font-size: 1.5rem;
+    color: #F38000;
+}
+
+
+/* styling the links to look different when hovering */
+#navlinks {
+    display: flex;
+    gap: 2rem;
+    font-size: 1rem;
+}
+
+#navlinks a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5em;
+    border-radius: 10px;
+}
+
+#navlinks a:hover {
+    color: white;
+    background-color: rgba(150, 161, 120, 0.614);
+}
+
+/*hero section and about me */
+#hero {
+    position: realtive;
+}
+
+#hero img {
+    height: 80vh;
+    width: 100%;
+}
+
+#herotxt {
+    color: white;
+    background-color: rgba(235, 186, 201, 0.666);
+    ;
+    border-radius: 30px;
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    top: 150px;
+    right: 50px;
+    padding: 1em;
+}
+
+#herotxt h1 {
+    margin: 10px;
+    font-size: 55px;
+    color: #F38000;
+}
+
+#herotxt p {
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+/* grid to make subject cards*/
+#subjects {
+    margin: 20px;
+    font-size: 25px;
+    color: #F38000;
+    text-align: center;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(3, 400px);
+    gap: 30px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.gcard {
+    height: 550px;
+    background-color: #B3A67E;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0px #444316;
+    transition: transform 0.3s ease;
+}
+
+/* making the cards responsive*/
+.cardlink {
+    text-decoration: none;
+}
+
+/* animation for when you hover*/
+.gcard:hover {
+    transform: translateY(-20px);
+}
+
+/* styling inside each card*/
+.gcard h2 {
+    color: #934718;
+    padding-top: 30px;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* styling the description list*/
+.gcard dl {
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 20px;
+}
+
+.gcard dt {
+    color: #a86449;
+    margin-top: 10px;
+}
+
+.gcard dd {
+    color: rgb(122, 92, 100);
+    font-size: 17px;
+}
+
+/* daily logs styling*/
+#logs {
+    margin: 20px;
+    font-size: 25px;
+    color: #F38000;
+    text-align: center;
+}
+
+/* using flex to style the cards for log*/
+#flex {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.fcard {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 30px 40px 40px;
+    width: 1250px;
+    box-sizing: border-box;
+
+    background: rgb(203, 155, 168);
+    border-radius: 10px;
+    box-shadow: 10px 10px 0px #95535f;
+
+}
+
+.log {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    ;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+
+}
+
+/* styling inside the log cards*/
+/* using overflow to make sure the text doesnt interfere with the image*/
+.log .data {
+    overflow: hidden;
+}
+
+.fcard h2 {
+    color: #934718;
+    font-size: 36px;
+}
+
+.log dt {
+    color: #a86449;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.log dd {
+    color: rgb(122, 92, 100);
+    font-size: 20px;
+}
+
+/* styling the images with object fit and box shadow */
+.log img {
+    width: 360px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+    box-shadow: 4px 4px 0px rgba(100, 50, 60, 0.3);
+}
+
+/* styling progression section*/
+#progress {
+    margin: 20px;
+    font-size: 25px;
+    color: #F38000;
+    text-align: center;
+}
+
+#summary {
+    background-color: #B3A67E;
+    color: #a86449;
+    font-size: 20px;
+    margin-left: 95px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 0px #444316;
+    max-width: 1250px;
+}
+
+#summary p {
+    padding: 10px;
+    color: rgb(122, 92, 100);
+    text-align: start;
+    font-weight: bold;
+}
